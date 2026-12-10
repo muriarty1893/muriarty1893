@@ -1,7 +1,5 @@
 <div align="center">
 
-# Hey, I'm Murat Eker
-
 
 
 [![Portfolio](https://img.shields.io/badge/murateker.com.tr-000?style=for-the-badge&logo=safari&logoColor=white)](https://murateker.com.tr)
